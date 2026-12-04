@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antigravity Neko — Browser Playground</title>
+    <link rel="stylesheet" href="./demo/playground.css" />
+    <link rel="stylesheet" href="./widget/pet.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="debug-bar" role="toolbar" aria-label="Antigravity Neko playground controls">
+        <div class="debug-group">
+          <span class="debug-title">Antigravity Neko</span>
+          <button type="button" class="dbg-btn is-active" data-set-state="idle">Idle</button>
+          <button type="button" class="dbg-btn" data-set-state="thinking">Thinking</button>
+          <button type="button" class="dbg-btn" data-set-state="tool_use">Tool Use</button>
+          <button type="button" class="dbg-btn" data-set-state="done">Done</button>
+          <button type="button" class="dbg-btn" data-set-state="error">Error</button>
+          <button type="button" class="dbg-btn" data-set-state="sleep">Sleep</button>
+        </div>
+        <div class="debug-group">
+          <button type="button" class="dbg-btn" id="btn-add-ctx">+80k ctx</button>
+          <button type="button" class="dbg-btn" id="btn-high-ctx">85% warn</button>
+          <button type="button" class="dbg-btn" id="btn-snap">Snap corner</button>
+          <button type="button" class="dbg-btn" id="btn-lang">EN / 中文</button>
+          <button type="button" class="dbg-btn" id="btn-theme">Dark / Light</button>
+        </div>
+      </div>
+
+      <div class="workspace">
+        <aside class="sidebar">
+          <div class="sidebar-header">
+            <div class="brand">
+              <span class="brand-dot"></span>
+              <span>Antigravity</span>
+            </div>
+            <button type="button" class="new-conv-btn" id="btn-new-conv">+ New</button>
+          </div>
+          <div class="conv-section-label">Conversations</div>
+          <div class="conv-list" id="conv-list"></div>
+          <div class="sidebar-footer">
+            Hover for stats · Click for panel · 3× click to pet · Lift high for pixel parachute
+          </div>
+        </aside>
+
+        <main class="chat-pane">
+          <header class="chat-header">
+            <div>
+              <h1 class="chat-title" id="chat-title">Zero-token hook sync</h1>
+              <div class="chat-subtitle" id="chat-subtitle">Gemini 4 · Per-conversation isolated context</div>
+            </div>
+            <div class="chat-header-badge">0 tokens</div>
+          </header>
+
+          <section class="chat-stream" id="chat-stream"></section>
+
+          <div class="composer-wrap">
+            <div class="composer-box" id="mock-composer">
+              <textarea
+                id="composer-input"
+                rows="2"
+                placeholder="Ask Antigravity anything... (Press Enter to watch the pixel cat think)"
+              ></textarea>
+              <div class="composer-footer">
+                <span class="composer-model">Gemini 4 · 1M context</span>
+                <button type="button" class="send-btn" id="btn-send">Send ↑</button>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="./widget/pet.js"></script>
+    <script src="./demo/playground.js"></script>
+  </body>
+</html>

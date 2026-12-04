@@ -1,0 +1,9 @@
+.DS_Store
+AntigravityNeko.app/
+raw/
+raw_v2/
+scripts/preview_*.png
+scripts/check_*.png
+scripts/showcase_check_*.png
+*.tmp
+.antigravity-neko/

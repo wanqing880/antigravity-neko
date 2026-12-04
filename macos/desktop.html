@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antigravity Neko</title>
+    <link rel="stylesheet" href="./widget/pet.css" />
+  </head>
+  <body class="is-desktop-shell">
+    <script src="./widget/pet.js"></script>
+    <script>
+      (function () {
+        const pet = new window.AntigravityNekoPet({
+          desktopMode: true,
+          skinsData: window.__AGY_SKINS__ || null,
+          skinsUrl: "./assets/skins.json",
+          onChange: (snap) => {
+            try {
+              if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.petBridge) {
+                window.webkit.messageHandlers.petBridge.postMessage({
+                  type: "snapshot",
+                  snapshot: snap,
+                });
+              }
+            } catch (_) {}
+          },
+        });
+
+        window.__agyPet = pet;
+        pet.init().then(() => {
+          try {
+            if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.petBridge) {
+              window.webkit.messageHandlers.petBridge.postMessage({ type: "ready" });
+            }
+          } catch (_) {}
+        });
+      })();
+    </script>
+  </body>
+</html>

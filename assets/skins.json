@@ -1,0 +1,97 @@
+{
+  "defaultSkin": "white",
+  "skins": [
+    {
+      "id": "white",
+      "name": "Snow",
+      "name_zh": "小白",
+      "tag": "Blue-Eyed White",
+      "tag_zh": "蓝眼白猫",
+      "accent": "#5AA9FF",
+      "basePath": "./assets/cats/white",
+      "lines": [
+        "Meow~ watching your code closely",
+        "Purr... headpats grant +10 focus!",
+        "One more click and I'm charging treats ♡",
+        "Clean context, sharp mind!",
+        "Need a paw debugging that?"
+      ],
+      "lines_zh": [
+        "喵~ 正在盯着你的代码",
+        "呼噜呼噜…摸头加 buff！",
+        "再点我要收小鱼干啦 ♡",
+        "上下文干净，脑子清醒喵",
+        "需要我帮忙想一想吗？"
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Ginger",
+      "name_zh": "大橘",
+      "tag": "Green-Eyed Tabby",
+      "tag_zh": "绿眼橘猫",
+      "accent": "#F59E0B",
+      "basePath": "./assets/cats/orange",
+      "lines": [
+        "Purr... is it snack time yet?",
+        "Shared one brain cell, still shipped clean code",
+        "Headpats accepted, treats appreciated ♡",
+        "Stay calm, run the test suite first",
+        "Warm keyboard, perfect nap spot"
+      ],
+      "lines_zh": [
+        "咕噜咕噜…到饭点了吗？",
+        "十只橘猫九只胖，还有一只在写 Bug",
+        "摸够了记得给罐头喵 ♡",
+        "别慌，先跑个测试压压惊",
+        "好暖和，想趴键盘上睡觉"
+      ]
+    },
+    {
+      "id": "calico",
+      "name": "Calico",
+      "name_zh": "三花",
+      "tag": "Gold-Eyed Calico",
+      "tag_zh": "金眼三花",
+      "accent": "#E8794B",
+      "basePath": "./assets/cats/calico",
+      "lines": [
+        "Hmph, I'll allow one headpat~",
+        "That refactor actually looks neat",
+        "Careful, you're ruffling my fur ♡",
+        "Another graceful day supervising you",
+        "Meow? Starting a new feature?"
+      ],
+      "lines_zh": [
+        "哼，勉强让你摸一下喵",
+        "这段逻辑看起来挺顺眼的~",
+        "别连点啦，毛要被你撸乱了 ♡",
+        "今天也是优雅监工的一天",
+        "喵？又开新需求了？"
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Tuxedo",
+      "name_zh": "奶牛",
+      "tag": "Gold-Eyed Black",
+      "tag_zh": "金眼黑猫",
+      "accent": "#A78BFA",
+      "basePath": "./assets/cats/black",
+      "lines": [
+        "Night watcher on duty, meow",
+        "Tuxedo cats don't act cute... okay fine ♡",
+        "White mittens clean, zero lint errors",
+        "Late-night coding? I've got your back",
+        "Purr... fully charged, let's ship!"
+      ],
+      "lines_zh": [
+        "暗夜守望者已就位喵",
+        "穿燕尾服的猫不随便卖萌…好吧 ♡",
+        "白手套很干净，不许弄脏",
+        "深夜写代码，本喵陪你",
+        "呼噜…能量充满，继续冲！"
+      ]
+    }
+  ]
+}
